@@ -1,4 +1,5 @@
-## Fashion Store 
+<h1 align="center">Fashion Store 🛍️</h1>
+
 
 ##  Short Description
 Fashion Store is a frontend-based e-commerce website that showcases different fashion categories such as bags, belts, dresses, footwear, sunglasses, and watches.  
