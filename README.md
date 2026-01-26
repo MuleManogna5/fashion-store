@@ -61,27 +61,27 @@ Follow these steps to run the project locally:
 ---
 
 ##  Use Case / Who Is This For?
-Beginners learning HTML, CSS, and JavaScript
-Students building frontend portfolio projects
-Anyone interested in UI design for e-commerce websites
-Practice project for web development fundamentals
+- Beginners learning HTML, CSS, and JavaScript
+- Students building frontend portfolio projects
+- Anyone interested in UI design for e-commerce websites
+- Practice project for web development fundamentals
 
 ---
 ##  Learning Outcomes
-Learned how to structure a multi-page website
-Improved understanding of HTML and CSS layouts
-Gained experience in basic JavaScript interactions
-Learned to organize files and folders in a real project
-Improved UI design and visual presentation skills
+- Learned how to structure a multi-page website
+- Improved understanding of HTML and CSS layouts
+- Gained experience in basic JavaScript interactions
+- Learned to organize files and folders in a real project
+- Improved UI design and visual presentation skills
 
 --- 
 
 ##  Future Improvements
-Add shopping cart functionality
-Implement checkout and payment flow
-Add backend integration for products
-Make the website fully responsive
-Convert project into a React-based application
+- Add shopping cart functionality
+- Implement checkout and payment flow
+- Add backend integration for products
+- Make the website fully responsive
+- Convert project into a React-based application
 
 ---
 
