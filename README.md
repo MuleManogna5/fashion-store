@@ -1,4 +1,4 @@
-<h1 align="center">Fashion Store 🛍️</h1>
+<h1 align="center">Fashion Store - Veloura Store</h1>
 
 
 ##  Short Description
@@ -30,18 +30,28 @@ The project focuses on creating a clean, visually appealing UI using core web te
     ```text
     fashion-store/
     │
-├── index.html
-├── categories.html
-├── bags.html
-├── belts.html
-├── dresses.html
-├── footwear.html
-├── sunglasses.html
-├── watches.html
-├── style.css
-├── script.js
-└── images/
-
+    ├── .vscode/
+    │   └── settings.json
+    │
+    ├── bags/
+    ├── belts/
+    ├── dresses/
+    ├── footwear/
+    ├── images/
+    ├── sunglasses/
+    ├── watches/
+    │
+    ├── index.html
+    ├── categories.html
+    ├── bags.html
+    ├── belts.html
+    ├── dresses.html
+    ├── footwear.html
+    ├── sunglasses.html
+    ├── watches.html
+    │
+    ├── style.css
+    └── script.js
 
 ---
 
