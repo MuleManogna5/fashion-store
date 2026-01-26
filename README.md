@@ -1,5 +1,15 @@
 <h1 align="center">Fashion Store - Veloura Store</h1>
 
+## 📸 Screenshots
+
+###  Home Page
+![Home Page](screenshots/home.png)
+
+###  Category Page
+![Category Page](screenshots/category.png)
+
+###  Categories Preview
+![Categories Preview](screenshots/products.png)
 
 ##  Short Description
 Fashion Store is a frontend-based e-commerce website that showcases different fashion categories such as bags, belts, dresses, footwear, sunglasses, and watches.  
