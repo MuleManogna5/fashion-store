@@ -25,7 +25,10 @@ The project focuses on creating a clean, visually appealing UI using core web te
 ---
 
 ##  Folder Structure
+
+```text
 fashion-store/
+│
 ├── index.html
 ├── categories.html
 ├── bags.html
@@ -37,6 +40,7 @@ fashion-store/
 ├── style.css
 ├── script.js
 └── images/
+
 
 ---
 
