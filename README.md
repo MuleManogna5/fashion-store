@@ -5,7 +5,7 @@
 ###  Home Page
 ![Home Page](screenshots/home.png)
 
-###  Category Page
+## Category Page
 ![Category Page](screenshots/category.png)
 
 ###  Categories Preview
