@@ -96,7 +96,7 @@ Follow these steps to run the project locally:
 ---
 
 ##  Author
-Manogna Reddy
-B.Tech AIML Student
-GitHub: https://github.com/MuleManogna5
+Manogna Reddy -
+B.Tech AIML Student - 
+GitHub: https://github.com/MuleManogna5 -
 Email: manognareddymule@gmail.com
