@@ -26,7 +26,7 @@ The project focuses on creating a clean, visually appealing UI using core web te
 
 ##  Folder Structure
 
-```text
+    ```text
 fashion-store/
 │
 ├── index.html
